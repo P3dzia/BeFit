@@ -1,0 +1,17 @@
+﻿@{
+    ViewData["Title"] = "Strona główna";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Witaj w BeFit</h1>
+    <p>Aplikacja do zarządzania treningami na siłowni.</p>
+
+    @if (!User.Identity.IsAuthenticated)
+    {
+        <p>Zaloguj się, aby uzyskać dostęp do swoich treningów.</p>
+    }
+    else
+    {
+        <p>Wybierz odpowiednią opcję z menu powyżej.</p>
+    }
+</div>
